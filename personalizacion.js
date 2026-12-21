@@ -9,7 +9,7 @@
  */
 (() => {
   'use strict';
-  const FECHA_FIJA = '2026-11-21'; // 21 de noviembre de 2026. Cambia aquí la fecha.
+  const FECHA_FIJA = '2026-12-18'; // 21 de noviembre de 2026. Cambia aquí la fecha.
   const ETIQUETA = 'Prototipo';
 
   const raiz = document.getElementById('app');
